@@ -14,6 +14,18 @@ const [allImages, setAllImages] = useState<string[]>([]);
   const newsItems = [
 
 
+          {
+            title: "🏆 Best Presentation Award",
+    
+            content:
+              "<strong>Ina</strong> received best poster award in ML4Science 2026 held at IIT Hyderabad (23-25 November, 2026).",
+    
+            doi: "",
+    
+            note: "",
+          },
+
+    
 
           {
             title: "🏆 Best Presentation Award",
