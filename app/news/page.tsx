@@ -15,7 +15,7 @@ const [allImages, setAllImages] = useState<string[]>([]);
 
 
           {
-            title: "🏆 Best Presentation Award",
+            title: "🏆 Best Poster Award",
     
             content:
               "<strong>Ina</strong> received best poster award in ML4Science 2026 held at IIT Hyderabad (23-25 November, 2026).",
@@ -28,7 +28,7 @@ const [allImages, setAllImages] = useState<string[]>([]);
     
 
           {
-            title: "🏆 Best Presentation Award",
+            title: "🏆 Best Poster Award",
     
             content:
               "<strong>Sulekha</strong> received best poster award in Chemistry Day held at IISER Tirupati (13 November, 2026).",
@@ -195,6 +195,16 @@ const [allImages, setAllImages] = useState<string[]>([]);
 
   const gallery = [
 
+
+
+    {
+      caption: "Ina receiving best poster award at ML4Science at IIT Hyderabad (25/11/2026)",
+      images: [
+        "/ESMSCCG/photos/news/ml4science_ina.jpeg",
+        
+      ],
+    },
+    
 
     {
       caption: "Chemistry Day (13.11.2026)",
