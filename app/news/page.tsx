@@ -198,7 +198,7 @@ const [allImages, setAllImages] = useState<string[]>([]);
 
 
     {
-      caption: "Ina receiving best poster award at ML4Science at IIT Hyderabad (25/11/2026)",
+      caption: "Ina receiving best poster award in ML4Science at IIT Hyderabad (25/11/2026)",
       images: [
         "/ESMSCCG/photos/news/ml4science_ina.jpeg",
         
