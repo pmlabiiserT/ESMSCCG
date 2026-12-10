@@ -16,8 +16,27 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PMLab | IISER Tirupati",
-  description: "Excited State & Multi Scale Computational Chemistry Group",
+  title: "Dr. Padmabati Mondal | PMLab, IISER Tirupati",
+
+  description:
+    "Official website of PMLab (ESMSCCG), the Excited State & Multi Scale Computational Chemistry Group led by Dr. Padmabati Mondal, Assistant Professor in the Department of Chemistry at the Indian Institute of Science Education and Research (IISER) Tirupati. Explore research in computational chemistry, excited-state quantum chemistry, photochemistry, spectroscopy, molecular modelling and multiscale simulations.",
+
+  alternates: {
+    canonical: "https://pmlabiisert.github.io/ESMSCCG/",
+  },
+
+  openGraph: {
+    title: "Dr. Padmabati Mondal | PMLab, IISER Tirupati",
+
+    description:
+      "Official website of PMLab (ESMSCCG), led by Dr. Padmabati Mondal at IISER Tirupati. Research in computational chemistry, photochemistry, spectroscopy and multiscale molecular modelling.",
+
+    url: "https://pmlabiisert.github.io/ESMSCCG/",
+
+    siteName: "PMLab | IISER Tirupati",
+
+    type: "website",
+  },
 };
 
 export const viewport: Viewport = {
