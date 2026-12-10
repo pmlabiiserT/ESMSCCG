@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pmlabiisert.github.io/ESMSCCG/sitemap.xml
