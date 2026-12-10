@@ -119,7 +119,7 @@ export default function PublicationsPage() {
           "Deciphering the role of lysine mutation in the stability and dynamics of the Cren7–DNA complex"
     
           <span className="italic text-cyan-400 ml-2">
-            Phys. Chem. Chem. Phys.
+            Phys. Chem. Chem. Phys. (2026) 28 (46): 28928–28941
           </span>
     
           , 2026
