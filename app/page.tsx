@@ -5,20 +5,15 @@ import InteractiveScienceBackground from "./components/InteractiveScienceBackgro
 
 export default function Home() {
   return (
-    <main className="relative bg-black text-white min-h-screen overflow-x-hidden">
-
-  {/* ================================================= */}
-  {/* INTERACTIVE SCIENTIFIC BACKGROUND */}
-  {/* ================================================= */}
-
-  <div className="fixed inset-0 bg-black z-0" />
-
-  <div
-    className="fixed inset-0 bg-cover bg-center opacity-60 z-0"
-    style={{
-      backgroundImage: "url('/ESMSCCG/photos/home_pic/1.webp')",
-    }}
-  />
+    <main
+      data-lab="home"
+      className="relative min-h-screen text-white"
+    >
+      <div
+        aria-hidden="true"
+        className="lab-art bg-[url('/ESMSCCG/photos/home_pic/1.webp')]"
+      />     
+ 
 
   <InteractiveScienceBackground />
 
