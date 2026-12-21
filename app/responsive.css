@@ -96,9 +96,8 @@ main[data-lab="facilities"] {
 [data-lab="news"]
 section:first-of-type
 .backdrop-blur-md {
-  backdrop-filter: none;
+  backdrop-filter: blur(4px);
 }
-
 
 /* ================================================= */
 /* TEAM LEADER HEADING */
