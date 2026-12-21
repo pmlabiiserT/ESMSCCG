@@ -586,11 +586,15 @@ const AutoScrollGallery = ({ images }: { images: string[] }) => {
 
 
   return (
-    <main className="min-h-screen bg-[url('/ESMSCCG/photos/news/1.webp')] bg-cover bg-center bg-fixed text-white px-8 pt-32 pb-24 relative overflow-hidden">
 
-      {/* Overlay */}
-
-      <div className="absolute inset-0 bg-black/20" />
+    <main
+      data-lab="news"
+      className="relative min-h-screen text-white"
+    >
+      <div
+        aria-hidden="true"
+        className="lab-art bg-[url('/ESMSCCG/photos/news/1.webp')]"
+      />
 
 
 
