@@ -253,7 +253,7 @@ const topics: Topic[] = [
         file: "1.png",
         number: "01",
         caption: "Trans-azobenzene in RNA",
-        description: "The gold chromophore sits between the bases of the RNA duplex.",
+        description: "The gold-coloured chromophore sits between the bases of the RNA duplex.",
       },
       {
         file: "1_2.mp4",
@@ -1023,7 +1023,7 @@ function Note({ name }: { name: string }) {
         </>
       );
     case "4/4.png":
-      return "Bond stretching, angle bending, electrostatics and van der Waals interactions";
+      return "";
     case "4/5.png":
       return (
         <>
@@ -1032,7 +1032,7 @@ function Note({ name }: { name: string }) {
         </>
       );
     case "4/5_6.mp4":
-      return "Benzonitrile in the binding pocket of T4 lysozyme (L99A)";
+      return "";
     default:
       return null;
   }
