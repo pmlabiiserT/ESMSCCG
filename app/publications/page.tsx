@@ -3,18 +3,15 @@ import Image from "next/image";
 
 export default function PublicationsPage() {
   return (
-    <main className="relative min-h-screen overflow-hidden text-white px-6 pt-32 pb-24">
 
-  {/* Background Image */}
-
-  <div
-    className="fixed inset-0 bg-cover bg-center opacity-90 z-0"
-    style={{
-      backgroundImage: "url('/ESMSCCG/photos/publications/5.webp')",
-    }}
-  />
-
-  {/* Dark Overlay */}
+    <main
+      data-lab="publications"
+      className="relative min-h-screen text-white"
+    >
+      <div
+        aria-hidden="true"
+        className="lab-art bg-[url('/ESMSCCG/photos/publications/5.webp')]"
+      />
 
 {/* ================================================= */}
 {/* TOP HEADER */}
