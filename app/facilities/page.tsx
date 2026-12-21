@@ -82,7 +82,7 @@ export default function FacilitiesPage() {
     <main className="min-h-screen bg-[url('/ESMSCCG/photos/facilities/1.webp')] bg-cover bg-center bg-fixed text-white px-8 pt-48 pb-24 relative">
 
       {/* Overlay */}
-      <div className="absolute inset-0 bg-black/40" />
+      <div className="absolute inset-0 bg-black/15" />
 
       {/* ================================================= */}
       {/* HERO SECTION */}
