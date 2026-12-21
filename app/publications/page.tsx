@@ -8,7 +8,7 @@ export default function PublicationsPage() {
   {/* Background Image */}
 
   <div
-    className="fixed inset-0 bg-cover bg-center opacity-30 z-0"
+    className="fixed inset-0 bg-cover bg-center opacity-90 z-0"
     style={{
       backgroundImage: "url('/ESMSCCG/photos/publications/5.webp')",
     }}
