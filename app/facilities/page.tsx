@@ -79,10 +79,15 @@ export default function FacilitiesPage() {
   ];
 
   return (
-    <main className="min-h-screen bg-[url('/ESMSCCG/photos/facilities/1.webp')] bg-cover bg-center bg-fixed text-white px-8 pt-48 pb-24 relative">
 
-      {/* Overlay */}
-      <div className="absolute inset-0 bg-black/15" />
+    <main
+      data-lab="facilities"
+      className="relative min-h-screen text-white"
+    >
+      <div
+        aria-hidden="true"
+        className="lab-art bg-[url('/ESMSCCG/photos/facilities/1.webp')]"
+      />
 
       {/* ================================================= */}
       {/* HERO SECTION */}
@@ -102,10 +107,12 @@ export default function FacilitiesPage() {
           <div className="mt-16 flex justify-center lg:justify-start">
             <button
               onClick={() => {
-                window.scrollTo({
-                  top: window.innerHeight,
-                  behavior: "smooth",
-                });
+            
+                document
+                  .getElementById("facilities-section")
+                  ?.scrollIntoView({
+                    behavior: "smooth",
+                  });
               }}
               className="group flex flex-col items-center text-violet-300 hover:text-white transition-all duration-300 animate-[pulse_1.5s_infinite]"
             >
