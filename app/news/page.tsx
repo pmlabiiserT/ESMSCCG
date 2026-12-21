@@ -590,7 +590,7 @@ const AutoScrollGallery = ({ images }: { images: string[] }) => {
 
       {/* Overlay */}
 
-      <div className="absolute inset-0 bg-black/60" />
+      <div className="absolute inset-0 bg-black/20" />
 
 
 
