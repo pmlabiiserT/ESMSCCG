@@ -14,9 +14,9 @@ export default function Home() {
   <div className="fixed inset-0 bg-black z-0" />
 
   <div
-    className="fixed inset-0 bg-cover bg-center opacity-40 z-0"
+    className="fixed inset-0 bg-cover bg-center opacity-60 z-0"
     style={{
-      backgroundImage: "url('/ESMSCCG/photos/home_pic/home_bg_final.png')",
+      backgroundImage: "url('/ESMSCCG/photos/home_pic/1.webp')",
     }}
   />
 
