@@ -113,6 +113,7 @@ const software = {
   AutoDockFR: "https://ccsb.scripps.edu/agfr/documentation/",
   CGenFF: "https://cgenff.com/",
   "CHARMM-GUI": "https://www.charmm-gui.org/",
+  "CHARMM": "https://academiccharmm.org/",
   GROMACS: "https://www.gromacs.org/",
   Schrödinger: "https://www.schrodinger.com/platform/",
 } as const;
@@ -292,7 +293,7 @@ const topics: Topic[] = [
     slug: "topic_4_force_fields",
     title: "Non-conventional Forcefield Developments",
     copy: "We develop ab-initio based non-conventional force fields to model spectroscopic probe and biomolecular interactions. Especially we focus on parameterization of bonded and nonbonded interactions between spectroscopic probe and solvent/protein environment as well as active site of metalloprotein. The procedure follows four steps:\n\n(i) Parameterization via quantum chemical calculations\n(ii) Implementation and integration into the targeted systems\n(iii) Validation of the accuracy of force field parameters\n(iv) Checking transferability of the force fields for various systems.",
-    tools: ["Gaussian 16", "ORCA", "CGenFF", "CHARMM-GUI", "GROMACS", "VMD"],
+    tools: ["Gaussian 16", "ORCA", "CGenFF", "CHARMM-GUI", "CHARMM", "GROMACS", "VMD"],
     frames: [
       {
         file: "1.png",
