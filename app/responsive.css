@@ -1,185 +1,121 @@
-/* PMLab backgrounds. Keep the photo URL on the .lab-art div. */
+/* ================================================= */
+/* PMLAB SHARED WEBSITE LAYOUT */
+/* ================================================= */
+
 main[data-lab] {
-  --art-width: min(100%, 177.68svh);
-  --gutter: clamp(16px, 3vw, 48px);
   background: #040815;
-  overflow-wrap: anywhere;
+  isolation: isolate;
   overflow-x: clip;
 }
-main[data-lab]:not([data-lab="home"]) {
-  padding: clamp(136px, 9vw, 172px) var(--gutter) 4rem;
-}
+
+
+/* ================================================= */
+/* BACKGROUND IMAGES */
+/* ================================================= */
+
 .lab-art {
   position: fixed;
   inset: 0;
+  z-index: -1;
   pointer-events: none;
-  background-size: 0 0;
-  z-index: 0;
-}
-/* A dim, soft extension fills the area outside the original picture. */
-.lab-art::before, .lab-art::after {
-  content: "";
-  position: absolute;
-  background-image: inherit;
-  background-repeat: no-repeat;
+
+  height: min(100svh, 56.28vw);
+
   background-position: center;
-}
-.lab-art::before {
-  position: fixed;
-  inset: -24px;
-  background-size: cover;
-  filter: blur(20px) brightness(.48);
-}
-.lab-art::after {
-  width: var(--art-width);
-  aspect-ratio: 1672 / 941;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  background-size: contain;
-  opacity: .9;
-  mask-image: linear-gradient(90deg, transparent, black 4%, black 96%, transparent),
-              linear-gradient(transparent, black 4%, black 96%, transparent);
-  mask-composite: intersect;
-}
-[data-lab="home"] .lab-art::after { opacity: .65; }
-[data-lab="news"] .lab-art::after { opacity: .8; }
-[data-lab="facilities"] .lab-art::after { opacity: .85; }
+  background-repeat: no-repeat;
+  background-size: 100% auto;
 
-/* Use the extra room on larger desktops while limiting line length. */
-[data-lab] > .max-w-7xl, [data-lab] #explore-section > div {
-  max-width: clamp(80rem, 78vw, 98rem);
+  opacity: 0.9;
 }
+
+
+/* HOME */
+
+[data-lab="home"] .lab-art {
+  opacity: 0.6;
+  background-position: center 75%;
+}
+
+
+/* NEWS AND GALLERY */
+
+[data-lab="news"] .lab-art {
+  opacity: 0.8;
+}
+
+
+/* RESEARCH FACILITIES */
+
+[data-lab="facilities"] .lab-art {
+  opacity: 0.85;
+}
+
+
+/* PUBLICATIONS */
+
+[data-lab="publications"] .lab-art {
+  opacity: 0.9;
+}
+
+
+/* ================================================= */
+/* ORIGINAL PAGE SPACING */
+/* ================================================= */
+
+main[data-lab="news"] {
+  padding: 8rem 2rem 6rem;
+}
+
+main[data-lab="publications"] {
+  padding: 8rem 1.5rem 6rem;
+}
+
+main[data-lab="facilities"] {
+  padding: 12rem 2rem 6rem;
+}
+
+
+/* ================================================= */
+/* HOME PAGE */
+/* ================================================= */
+
 [data-lab="home"] > section:first-of-type {
-  min-height: 100svh;
-  margin-top: 0;
-  padding: 7.5rem var(--gutter) 2.5rem;
-}
-[data-lab="home"] > section:first-of-type h1 { font-size: clamp(2.25rem, 4.1vw, 3.75rem); }
-[data-lab="home"] > section:first-of-type img { width: clamp(96px, 15svh, 160px); height: auto; }
-[data-lab="home"] > section:first-of-type > a { margin-top: clamp(1.5rem, 5svh, 5rem); }
-[data-lab] #explore-section { min-height: auto; padding: 3rem var(--gutter) 4rem; }
-
-[data-lab="publications"] > .lab-art + div { padding: 1rem 0; margin-bottom: 2.5rem; }
-[data-lab="publications"] > section:first-of-type {
-  position: relative;
-  z-index: 1;
-  margin-bottom: clamp(3rem, 8svh, 6rem);
-}
-[data-lab="news"] section:first-of-type h2 { padding-right: 2.75rem; }
-[data-lab="news"] section:first-of-type > div { height: clamp(320px, 55svh, 640px); }
-[data-lab="facilities"] > section:first-of-type {
-  margin: 0 auto 4rem;
-  gap: clamp(2rem, 4vw, 4rem);
-}
-[data-lab="facilities"] > section:first-of-type h1 { font-size: clamp(2.4rem, 7.7vw, 6rem); }
-[data-lab="facilities"] > section:first-of-type h2 { font-size: clamp(1.5rem, 3.5vw, 3rem); }
-[data-lab="facilities"] > section:first-of-type img { height: auto; object-fit: contain; }
-#facilities-section { scroll-margin-top: 1.5rem; }
-#facilities-section > div > div { padding: clamp(1.125rem, 2.5vw, 2.5rem); }
-
-/* Leave the camera visible beside the News list on wider screens. */
-@media (min-width: 768px) and (orientation: landscape) {
-  [data-lab="news"] > section:first-of-type {
-    --news-offset: min(17vw, 30svh, 21rem);
-    width: min(63vw, 76rem, calc(50% + var(--news-offset)));
-    margin-left: calc(50% - var(--news-offset));
-  }
-  [data-lab="news"] section:first-of-type h1 { margin-left: 0; font-size: clamp(2.5rem, 5vw, 4.5rem); }
-}
-@media (min-width: 1024px) and (orientation: landscape) {
-  [data-lab="facilities"] > section:first-of-type {
-    max-width: min(72vw, 90rem);
-    right: min(6vw, 7rem);
-  }
-  [data-lab="facilities"] > section:first-of-type h1 { font-size: min(6.3vw, 6rem); }
-  [data-lab="facilities"] > section:first-of-type h2 { font-size: min(3vw, 3rem); }
+  min-height: min(100svh, 56.28vw);
 }
 
-/* Shared navigation. The existing click, hover and close handlers stay in place. */
-@media (max-width: 1023px) {
-  body > header { padding: 16px; }
-  body > header > div > a { gap: 8px; }
-  body > header > div > a img { width: 40px; height: auto; }
-  body > header h1 { font-size: 21px; line-height: 1.2; }
-  body > header p { font-size: 11px; letter-spacing: .14em; }
-  body > header h2 { font-size: 18px; line-height: 1.3; }
-  body > header button[aria-expanded] { width: 48px; height: 48px; gap: 5px; }
-  body > header button[aria-expanded] > div { width: 24px; height: 2px; }
-  body > header [aria-expanded] + div { max-width: calc(100vw - 32px); transition-property: width, opacity; }
-  body > header [aria-expanded] + div > div {
-    min-width: 0;
-    margin: 0;
-    max-height: calc(100dvh - 32px);
-    overflow-y: auto;
-    padding: 64px 24px 24px;
-    border-radius: 22px;
-  }
-  body > header [aria-expanded] + div > div > div { font-size: 18px; gap: 14px; }
-  [data-lab="home"] > canvas { opacity: .52; }
-  [data-lab="facilities"] > section:first-of-type > div:last-child { width: min(100%, 560px); margin: auto; }
-  [data-lab] > div.grid { gap: 2rem; }
+[data-lab="home"] #explore-section {
+  min-height: auto;
+  padding-block: 3rem;
 }
 
-/* On tall screens the complete image sits between the header and the copy.
-   Keep the lab logo in the clear centre of the Home illustration. */
-@media (orientation: portrait), (max-width: 767px) {
-  main[data-lab] { --art-top: 88px; --art-width: 100%; --art-height: 56.28vw; }
-  main[data-lab]:not([data-lab="home"]) { padding-top: calc(var(--art-top) + var(--art-height) + 1rem); }
-  .lab-art { position: absolute; bottom: auto; height: calc(var(--art-top) + var(--art-height)); }
-  .lab-art::after { top: var(--art-top); transform: translateX(-50%); }
-  [data-lab="home"] > section:first-of-type { min-height: auto; padding: var(--art-top) var(--gutter) 1rem; }
-  [data-lab="home"] > section:first-of-type > div:first-child {
-    display: grid;
-    height: var(--art-height);
-    place-items: center;
-    margin-bottom: 1.25rem;
-  }
-  [data-lab="home"] > section:first-of-type img { width: clamp(68px, 19vw, 148px); }
-  [data-lab="home"] > section:first-of-type h1 { font-size: clamp(1.65rem, 6.9vw, 3.25rem); text-wrap: balance; }
-  [data-lab="facilities"] > section:first-of-type { grid-template-columns: 1fr; }
-}
-@media (min-width: 1024px) and (orientation: portrait) {
-  main[data-lab] { --art-top: 124px; }
-}
-@media (max-width: 767px), (max-height: 520px) and (max-width: 1023px) {
-  main[data-lab] { --gutter: 16px; }
-  [data-lab] > section h1 { font-size: clamp(2rem, 8vw, 2.75rem); margin: 0 0 1rem; line-height: 1.15; }
-  [data-lab="home"] > section:first-of-type p { font-size: 1rem; margin-top: 0; }
-  [data-lab="home"] > section:first-of-type > a { margin-top: 1.75rem; }
-  [data-lab="home"] > section:first-of-type > a span { font-size: 1.125rem; margin-bottom: .5rem; }
-  [data-lab="home"] > section:first-of-type > a div { font-size: 2.5rem; }
-  [data-lab] #explore-section { padding-top: 1.5rem; }
-  [data-lab] #explore-section > div { gap: 1rem; }
-  [data-lab] #explore-section a { padding: 1.25rem; }
-  [data-lab] #explore-section h2, #facilities-section h2 { font-size: 1.5rem; line-height: 1.22; }
-  [data-lab] #explore-section p, #facilities-section p, #facilities-section span { font-size: 1rem; }
-  [data-lab="news"] section:first-of-type > div { padding-right: 0; }
-  [data-lab="news"] section:first-of-type .animate-ping { top: 1.25rem; right: 1rem; width: .625rem; height: .625rem; }
-  [data-lab="news"] section:first-of-type h2 { font-size: 1.3rem; line-height: 1.3; }
-  [data-lab="news"] section p { font-size: 1rem; }
-  [data-lab="news"] img[alt="gallery"] { object-fit: contain; height: min(70vw, 320px); }
-  [data-lab="publications"] > .lab-art + div { padding: 0; margin-bottom: 1.25rem; }
-  [data-lab="publications"] h1, [data-lab="publications"] h2 { font-size: 2rem; line-height: 1.25; }
-  [data-lab="publications"] section:first-of-type > div { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; }
-  [data-lab="publications"] a[href^="#year-"] { padding: .75rem .2rem; text-align: center; font-size: 1rem; }
-  [data-lab] section[id^="year-"] { margin-bottom: 3rem; scroll-margin-top: 1rem; }
-  [data-lab] section[id^="year-"] h2 { margin-bottom: 1rem; }
-  [data-lab] section[id^="year-"] > div > div { padding: 1rem; margin-bottom: 1rem; }
-  [data-lab] section[id^="year-"] p { font-size: 1rem; }
-  [data-lab="facilities"] section:first-of-type h2 { margin-bottom: 1rem; }
-  [data-lab="facilities"] section:first-of-type .mt-16 { margin-top: 1.5rem; }
-  [data-lab="facilities"] section:first-of-type button span { font-size: 1.1rem; }
-  #facilities-section .grid-cols-2 { grid-template-columns: 1fr; }
-  [data-lab] > div.grid { margin-top: 2rem; }
-  [data-lab] > div.grid span { font-size: 1rem; }
 
-  /* Allow the existing About, Team and Contact headings to wrap. */
-  main:not([data-lab]):not(.pml-research) { overflow-wrap: anywhere; }
-  main:not([data-lab]) :is(h1,h2,h3):is(.text-7xl,.text-6xl,.text-5xl,.whitespace-nowrap) {
-    font-size: clamp(1.75rem, 7vw, 2.5rem);
-    line-height: 1.2;
-    white-space: normal;
-    margin-left: 0;
-  }
+/* ================================================= */
+/* KEEP NEWS BACKGROUND SHARP */
+/* ================================================= */
+
+[data-lab="news"]
+section:first-of-type
+.backdrop-blur-md {
+  backdrop-filter: none;
+}
+
+
+/* ================================================= */
+/* TEAM LEADER HEADING */
+/* ================================================= */
+
+main h1.whitespace-nowrap.tracking-tight {
+  font-size: min(4.3vw, 3.75rem);
+}
+
+
+/* ================================================= */
+/* TEAM FOOTBALL FIELD SPACING */
+/* ================================================= */
+
+main a.absolute:is(
+  [href="#ms1"],
+  [href="#ms3"]
+) {
+  bottom: 21%;
 }
