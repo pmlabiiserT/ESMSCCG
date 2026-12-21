@@ -39,8 +39,8 @@ export default function InteractiveScienceBackground() {
     const particles: Particle[] = [];
 
 
-    const isMobile = window.matchMedia("(max-width: 767px)").matches;
-    const particleCount = isMobile ? 141 : 94;
+    const isMobile = window.matchMedia("(max-width: 1023px)").matches;
+    const particleCount = isMobile ? 30 : 94;
 
     for (let i = 0; i < particleCount; i++) {
       const angle = Math.random() * Math.PI * 2;
@@ -183,7 +183,7 @@ export default function InteractiveScienceBackground() {
     };
 
     const drawConnections = () => {
-      const maxDistance = 145;
+      const maxDistance = isMobile ? 80 : 145;
 
       for (let i = 0; i < particles.length; i++) {
         for (let j = i + 1; j < particles.length; j++) {
