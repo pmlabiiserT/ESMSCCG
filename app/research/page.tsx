@@ -1553,7 +1553,7 @@ body:has(.pml-research) > header [aria-expanded] + div > div { max-height: calc(
 
 .pml-research .intro p,
 .pml-research .topicpage .words p {
-  font-size: clamp(20px, 1.35vw, 24px);
+  font-size: clamp(21px, 1.45vw, 26px);
   line-height: 1.65;
 }
 
@@ -1561,7 +1561,7 @@ body:has(.pml-research) > header [aria-expanded] + div > div { max-height: calc(
 /* 3. Software names and hyperlinks */
 
 .pml-research .software a {
-  font-size: clamp(18px, 1.15vw, 21px);
+  font-size: clamp(19px, 1.22vw, 22px);
   padding: 8px 17px;
 }
 
@@ -1581,7 +1581,7 @@ body:has(.pml-research) > header [aria-expanded] + div > div { max-height: calc(
 /* 5. Space between animations and description */
 
 .pml-research .topicpage .sequence {
-  margin-bottom: clamp(48px, 3.5vw, 72px);
+  margin-bottom: clamp(56px, 4.2vw, 84px);
 }
 
 
@@ -1598,13 +1598,13 @@ body:has(.pml-research) > header [aria-expanded] + div > div { max-height: calc(
 
   .pml-research .intro,
   .pml-research .topicpage {
-    max-width: 1360px;
+    max-width: 1480px;
   }
 
   .pml-research .intro p,
   .pml-research .topicpage .words p,
   .pml-research .topicpage .software {
-    max-width: 1320px;
+    max-width: 1440px;
     margin-inline: auto;
   }
 
