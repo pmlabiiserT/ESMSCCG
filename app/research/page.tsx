@@ -1537,4 +1537,112 @@ body:has(.pml-research) > header [aria-expanded] + div > div { max-height: calc(
 
 @media (max-width: 360px) { body:has(.pml-research) > header .group { gap: 6px; } body:has(.pml-research) > header .group img { width: 35px; } body:has(.pml-research) > header .group p { font-size: 9px; } body:has(.pml-research) > header .group h1 { font-size: 21px; } }
 
+/* =========================================
+   RESEARCH PAGE — READABILITY IMPROVEMENTS
+   ========================================= */
+
+
+/* 1. Remove the temporary white outline */
+
+.pml-research main.topicpage:focus {
+  outline: none;
+}
+
+
+/* 2. Introduction and four topic descriptions */
+
+.pml-research .intro p,
+.pml-research .topicpage .words p {
+  font-size: clamp(20px, 1.35vw, 24px);
+  line-height: 1.65;
+}
+
+
+/* 3. Software names and hyperlinks */
+
+.pml-research .software a {
+  font-size: clamp(18px, 1.15vw, 21px);
+  padding: 8px 17px;
+}
+
+.pml-research .software > div {
+  gap: 14px;
+}
+
+
+/* 4. Tools heading */
+
+.pml-research .software h3 {
+  font-size: clamp(26px, 1.5vw, 29px);
+  margin-bottom: 20px;
+}
+
+
+/* 5. Space between animations and description */
+
+.pml-research .topicpage .sequence {
+  margin-bottom: clamp(48px, 3.5vw, 72px);
+}
+
+
+/* 6. Space between description and Tools */
+
+.pml-research .topicpage .software {
+  margin-top: 40px;
+}
+
+
+/* 7. Wider layout for large desktop monitors */
+
+@media (min-width: 1500px) {
+
+  .pml-research .intro,
+  .pml-research .topicpage {
+    max-width: 1360px;
+  }
+
+  .pml-research .intro p,
+  .pml-research .topicpage .words p,
+  .pml-research .topicpage .software {
+    max-width: 1320px;
+    margin-inline: auto;
+  }
+
+}
+
+
+/* 8. Mobile and smaller screens */
+
+@media (max-width: 767px) {
+
+  .pml-research .intro p,
+  .pml-research .topicpage .words p {
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  .pml-research .software a {
+    font-size: 17px;
+    padding: 7px 13px;
+  }
+
+  .pml-research .software > div {
+    gap: 10px;
+  }
+
+  .pml-research .software h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+  }
+
+  .pml-research .topicpage .sequence {
+    margin-bottom: 36px;
+  }
+
+  .pml-research .topicpage .software {
+    margin-top: 28px;
+  }
+
+}
+
 `;
