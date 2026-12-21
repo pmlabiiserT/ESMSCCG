@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import MenuBar from "./MenuBar";
 import "./globals.css";
+import "./responsive.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -40,8 +41,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  width: 1200,
-  initialScale: 0.33,
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({
