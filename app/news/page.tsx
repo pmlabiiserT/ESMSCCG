@@ -14,6 +14,19 @@ const [allImages, setAllImages] = useState<string[]>([]);
   const newsItems = [
 
 
+
+    
+          {
+            title: "📰 New Publication",
+          
+            content:
+              "Suvadip Samanta, Kruthika Avadhani, and Padmabati Mondal published in <strong>The Journal of Physical Chemistry B</strong>",
+          
+            doi:
+              "DOI: 10.1021/acs.jpcb.6c05964",
+          },
+
+    
           {
             title: "🏆 Best Poster Award",
     
