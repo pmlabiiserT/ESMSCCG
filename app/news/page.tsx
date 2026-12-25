@@ -23,7 +23,7 @@ const [allImages, setAllImages] = useState<string[]>([]);
               "Suvadip Samanta, Kruthika Avadhani, and Padmabati Mondal published in <strong>The Journal of Physical Chemistry B</strong>",
           
             doi:
-              "DOI: 10.1021/acs.jpcb.6c05964",
+              "10.1021/acs.jpcb.6c05964",
           },
 
     
@@ -60,7 +60,7 @@ const [allImages, setAllImages] = useState<string[]>([]);
               "Arunima Verma and Padmabati Mondal published in <strong>Physical Chemistry Chemical Physics</strong>",
           
             doi:
-              "DOI: 10.1039/d6cp03247h",
+              "10.1039/d6cp03247h",
           },
 
 
@@ -72,7 +72,7 @@ const [allImages, setAllImages] = useState<string[]>([]);
               "Prabhakar Bhardwaj, Sanjai Muthusamy, Soumyadip Ray, Padmabati Mondal and Pankaj Kumar published in <strong>Inorganic Chemistry Frontiers</strong>",
           
             doi:
-              "DOI: 10.1039/D6QI00546B",
+              "10.1039/D6QI00546B",
           },
 
 
