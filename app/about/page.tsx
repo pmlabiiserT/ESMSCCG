@@ -34,7 +34,7 @@ export default function AboutPage() {
           {/* Intro */}
           <div>
 
-            <p className="uppercase tracking-[0.4em] text-cyan-400 mb-4 text-sm">
+            <p className="uppercase tracking-[0.4em] text-amber-200 font-semibold mb-4 text-sm drop-shadow-[0_0_10px_rgba(253,230,138,0.3)]">
               Principal Investigator
             </p>
 
@@ -51,40 +51,49 @@ export default function AboutPage() {
                     href="https://scholar.google.com/citations?user=u61Vm5MAAAAJ&hl=en"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-cyan-300 hover:text-white transition duration-300 hover:drop-shadow-[0_0_12px_rgba(34,211,238,0.8)]"
+                    className="text-violet-200 font-medium hover:text-white hover:underline underline-offset-4 transition duration-300 hover:drop-shadow-[0_0_12px_rgba(196,181,253,0.7)]"
                   >
                     Google Scholar
                   </a>
                 
-                  <span className="text-gray-500">|</span>
+                  <span className="text-gray-300/70">|</span>
                 
                   <a
                     href="https://orcid.org/0000-0003-1523-630X"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-cyan-300 hover:text-white transition duration-300 hover:drop-shadow-[0_0_12px_rgba(34,211,238,0.8)]"
+                    className="text-violet-200 font-medium hover:text-white hover:underline underline-offset-4 transition duration-300 hover:drop-shadow-[0_0_12px_rgba(196,181,253,0.7)]"
                   >
                     ORCID ID
                   </a>
                 
-                  <span className="text-gray-500">|</span>
+                  <span className="text-gray-300/70">|</span>
                 
                   <a
                     href="https://www.researchgate.net/profile/Padmabati-Mondal"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-cyan-300 hover:text-white transition duration-300 hover:drop-shadow-[0_0_12px_rgba(34,211,238,0.8)]"
+                    className="text-violet-200 font-medium hover:text-white hover:underline underline-offset-4 transition duration-300 hover:drop-shadow-[0_0_12px_rgba(196,181,253,0.7)]"
                   >
                     ResearchGate
                   </a>
                 
                 </div>
 
+
                 <div className="flex items-center gap-5 mt-5 mb-8 flex-wrap">
 
-                  <p className="text-gray-300 text-xl md:text-2xl leading-relaxed tracking-wide">
+                  <p className="flex items-center gap-4 text-white text-xl md:text-2xl font-medium leading-relaxed tracking-wide">
 
-                    Academic Genealogy →
+                    Academic Genealogy
+
+                    <span
+                      aria-hidden="true"
+                      className="text-amber-200 text-4xl md:text-5xl font-black leading-none drop-shadow-[0_0_12px_rgba(253,230,138,0.5)]"
+                      style={{ WebkitTextStroke: "1px currentColor" }}
+                    >
+                      →
+                    </span>
 
                   </p>
 
@@ -92,11 +101,9 @@ export default function AboutPage() {
                     href="https://academictree.org/chemistry/tree.php?pid=831191"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-6 py-3 rounded-full bg-cyan-400/10 border border-cyan-400 text-cyan-300 font-semibold tracking-wide hover:bg-cyan-400 hover:text-black hover:scale-105 hover:-translate-y-2 transition-all duration-300 shadow-[0_0_25px_rgba(34,211,238,0.65)] animate-[pulse_1.2s_infinite]"
+                    className="px-6 py-3 rounded-full bg-amber-300/10 border border-amber-300/80 text-amber-200 font-bold tracking-wide hover:bg-amber-300 hover:text-slate-950 hover:scale-105 hover:-translate-y-1 transition-all duration-300 shadow-[0_0_18px_rgba(252,211,77,0.2)] hover:shadow-[0_0_30px_rgba(252,211,77,0.5)]"
                   >
-
-                    Click Here 
-
+                    Click Here
                   </a>
 
                 </div>
