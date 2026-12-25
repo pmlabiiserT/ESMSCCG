@@ -126,7 +126,7 @@ export default function QuantumFieldBackground() {
       {/* ================================================= */}
 
       <svg
-        className="absolute inset-0 w-full h-full opacity-[0.55] animate-[orbitalRotate_14s_ease-in-out_infinite]"
+        className="absolute inset-0 w-full h-full opacity-[0.43] animate-[orbitalRotate_14s_ease-in-out_infinite]"
         viewBox="0 0 1000 1000"
         preserveAspectRatio="none"
         style={{
@@ -402,7 +402,7 @@ export default function QuantumFieldBackground() {
         @media (max-width: 768px) {
 
           svg {
-            opacity: 0.40;
+            opacity: 0.33;
           }
 
           @keyframes orbitalRotate {
