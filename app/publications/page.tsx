@@ -188,7 +188,7 @@ export default function PublicationsPage() {
             Inorg. Chem. Front.
           </span>
 
-          , 2026, (Accepted Manuscript)
+          , 2026, 13 (13): 5841–5849
 
         </p>
 
