@@ -114,11 +114,11 @@ export default function QuantumFieldBackground() {
       {/* BASE BACKGROUND */}
       {/* ================================================= */}
 
-      <div className="absolute inset-0 bg-gradient-to-b from-slate-800 via-blue-900 to-slate-800" />
+      <div className="absolute inset-0 bg-gradient-to-b from-[#080F20] via-[#102348] to-[#080F20]" />
 
       {/* Central scientific glow */}
 
-      <div className="absolute left-1/2 top-[28%] -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] rounded-full bg-cyan-400/[0.06] blur-[130px]" />
+      <div className="absolute left-1/2 top-[28%] -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] rounded-full bg-indigo-400/[0.08] blur-[130px]" />
 
 
       {/* ================================================= */}
