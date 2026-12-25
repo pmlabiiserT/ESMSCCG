@@ -111,7 +111,7 @@ export default function PublicationsPage() {
     
           S. Samanta, K. Avadhani, P. Mondal, 
     
-          "Development, Implementation, and Validation of Complete Force Fields for Metalloenzymes Containing Fe(H2O)3His2Glu Active Site"
+          "Development, Implementation, and Validation of Complete Force Fields for Metalloenzymes Containing Fe(H<sub>2</sub>O)<sub>3</sub>His<sub>2</sub>Glu Active Site"
     
           <span className="italic text-cyan-400 ml-2">
             J. Phys. Chem. B
